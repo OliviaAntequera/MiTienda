@@ -11,4 +11,6 @@
         <item quantity="one">%d producto pendiente</item>
         <item quantity="other">%d productos pendientes</item>
     </plurals>
+
+    <string name="icon_delete">Eliminar</string>
 </resources>

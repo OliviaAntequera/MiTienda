@@ -10,4 +10,6 @@
         <item quantity="one">%d pending product</item>
         <item quantity="other">%d pending products</item>
     </plurals>
+
+    <string name="icon_delete">Delete</string>
 </resources>
