@@ -1,3 +1,13 @@
 <resources>
-    <string name="app_name">MiTienda</string>
+    <string name="app_name">ListaCompra</string>
+    <string name="product_label">Product name</string>
+    <string name="add_button">Add</string>
+    <string name="empty_list_message">Your shopping list is empty</string>
+    <string name="icon_bought">Bought</string>
+    <string name="icon_pending">Pending</string>
+
+    <plurals name="pending_products">
+        <item quantity="one">%d pending product</item>
+        <item quantity="other">%d pending products</item>
+    </plurals>
 </resources>
